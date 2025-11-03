@@ -1,0 +1,26 @@
+{
+  "name": "build",
+  "version": "1.0.0",
+  "description": "simple rollup build and live-server check",
+  "homepage": "https://github.com/gemetalreg/15-build#readme",
+  "bugs": {
+    "url": "https://github.com/gemetalreg/15-build/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gemetalreg/15-build.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "live-server",
+    "build": "rollup index.js --file bundle.js --format iife"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "rollup": "^4.52.5"
+  }
+}
